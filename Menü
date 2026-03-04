@@ -24,7 +24,7 @@ def calculator_choice():
     return choice
 
 
-                                    #umrechnungsblöcke
+                            #umrechnungsblöcke
 def kilometer_umrechnung():
     print("Kilometer ausgewählt")
     wert = float(input("Wie viele Kilometer? "))
@@ -103,4 +103,9 @@ def calculator():
         case "8":
             celsius_umrechnung()
 
-calculator()
+while True:
+    calculator()
+
+    nochmal = input("Neue Rechnung starten? (y/n):")
+    if nochmal =="n":
+        break

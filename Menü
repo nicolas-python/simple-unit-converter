@@ -1,18 +1,19 @@
 #simple_unit_converter
+                                        #menü
 print("Einheiten Rechner gestartet!")
 def calculator_choice():
     choice = None
 
     while choice not in ["1","2","3","4","5","6","7","8"]:
         print("Python simple-unit-converter")
-        print("1 = Kilometer")
-        print("2 = Meter")
-        print("3 = Kilogramm")
-        print("4 = Gramm")
-        print("5 = Liter")
-        print("6 = Milliliter")
-        print("7 = Fahrenheit")
-        print("8 = Celsius")
+        print("1 = kilometer")
+        print("2 = meter")
+        print("3 = kilogram")
+        print("4 = gramm")
+        print("5 = liter")
+        print("6 = milliliter")
+        print("7 = fahrenheit")
+        print("8 = celsius")
 
         choice = input("Wähle eine Option = ")
         print("Du hast gewählt:", choice)
@@ -22,4 +23,84 @@ def calculator_choice():
 
     return choice
 
-calculator_choice()
+
+                                    #umrechnungsblöcke
+def kilometer_umrechnung():
+    print("Kilometer ausgewählt")
+    wert = float(input("Wie viele Kilometer? "))
+    meter = wert * 1000
+    print("Es sind", meter, "Meter")
+
+
+def meter_umrechnung():
+    print("Meter ausgewählt")
+    wert = float(input("Wie viele Meter? "))
+    kilometer = wert / 1000
+    print("Es sind", kilometer, "Kilometer")
+
+
+def kilogramm_umrechnung():
+    print("Kilogramm ausgewählt")
+    wert = float(input("Wie viele Kilogramm? "))
+    gramm = wert * 1000
+    print("Es sind", gramm, "Gramm")
+
+
+def gramm_umrechnung():
+    print("Gramm ausgewählt")
+    wert = float(input("Wie viele Gramm? "))
+    kilogramm = wert / 1000
+    print("Es sind", kilogramm, "Kilogramm")
+
+
+def liter_umrechnung():
+    print("Liter ausgewählt")
+    wert = float(input("Wie viele Liter? "))
+    milliliter = wert * 1000
+    print("Es sind", milliliter, "Milliliter")
+
+
+def milliliter_umrechnung():
+    print("Milliliter ausgewählt")
+    wert = float(input("Wie viele Milliliter? "))
+    liter = wert / 1000
+    print("Es sind", liter, "Liter")
+
+
+def fahrenheit_umrechnung():
+    print("Fahrenheit ausgewählt")
+    wert = float(input("Wie viele Fahrenheit? "))
+    celsius = (wert - 32) / 1.8
+    print("Es sind", celsius, "Celsius")
+
+
+def celsius_umrechnung():
+    print("Celsius ausgewählt")
+    wert = float(input("Wie viele Celsius? "))
+    fahrenheit = wert * 1.8 + 32
+    print("Es sind", fahrenheit, "Fahrenheit")
+
+
+                                    #auswahl der umrechung
+def calculator():
+    choice = calculator_choice()
+
+    match choice:
+        case "1":
+            kilometer_umrechnung()
+        case "2":
+            meter_umrechnung()
+        case "3":
+            kilogramm_umrechnung()
+        case "4":
+            gramm_umrechnung()
+        case "5":
+            liter_umrechnung()
+        case "6":
+            milliliter_umrechnung()
+        case "7":
+            fahrenheit_umrechnung()
+        case "8":
+            celsius_umrechnung()
+
+calculator()

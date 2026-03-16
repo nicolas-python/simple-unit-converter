@@ -1,6 +1,6 @@
 # Simple Unit Converter
 
-Ein einfaches Python-Programm zur Umrechnung verschiedener Einheiten.
+Ein Python-Programm zur Umrechnung verschiedener Einheiten.
 
 ## Funktionen
 
